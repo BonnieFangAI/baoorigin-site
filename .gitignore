@@ -3,3 +3,4 @@ preview-*.png
 node_modules/
 .next/
 public/
+dist/
