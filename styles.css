@@ -30,8 +30,8 @@ img, svg { display: block; }
 .site-header.scrolled { height: 72px; background: rgba(18, 46, 41, .94); backdrop-filter: blur(14px); box-shadow: 0 1px rgba(255,255,255,.12); }
 .nav-wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-family: var(--display); font-size: 21px; font-weight: 700; letter-spacing: -.03em; }
-.brand-mark { width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.4; }
-.brand-mark circle { fill: currentColor; stroke: none; }
+.brand-mark { width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.brand-mark .mark-origin { fill: var(--copper); stroke: none; }
 .primary-nav { display: flex; align-items: center; gap: 34px; font-size: 14px; font-weight: 500; }
 .primary-nav > a:not(.nav-cta) { position: relative; }
 .primary-nav > a:not(.nav-cta)::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -6px; height: 1px; background: currentColor; transition: right .25s; }
