@@ -38,7 +38,6 @@ img, svg { display: block; }
 .primary-nav > a:not(.nav-cta):hover::after { right: 0; }
 .nav-cta { padding: 11px 18px; border: 1px solid rgba(255,255,255,.45); border-radius: 2px; transition: background .2s, color .2s; }
 .nav-cta:hover { background: var(--cream); color: var(--green); }
-.nav-cta span { margin-left: 12px; }
 .menu-toggle { display: none; color: inherit; border: 0; background: transparent; padding: 10px; }
 .menu-toggle > span:not(.sr-only) { display: block; width: 24px; height: 1px; background: currentColor; margin: 6px 0; transition: transform .2s; }
 
@@ -64,8 +63,6 @@ h1 em, .approach h2 em { color: #d9e7df; font-style: normal; font-weight: 500; }
 .button-cream { background: var(--cream); color: var(--green); white-space: nowrap; }
 .text-link { display: inline-flex; align-items: center; gap: 16px; padding-bottom: 5px; border-bottom: 1px solid rgba(23,32,30,.45); font-size: 14px; font-weight: 600; }
 .light-link { color: var(--white); border-color: rgba(255,255,255,.5); }
-.text-link span { transition: transform .2s; }
-.text-link:hover span { transform: translate(3px, -2px); }
 .hero-card { justify-self: end; width: min(100%, 360px); padding: 30px; background: rgba(20,52,46,.72); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(12px); }
 .hero-card > p { margin: 0 0 18px; color: rgba(255,255,255,.65); font-size: 11px; text-transform: uppercase; letter-spacing: .16em; }
 .hero-card-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; padding-bottom: 25px; border-bottom: 1px solid rgba(255,255,255,.16); font-size: 13px; }
