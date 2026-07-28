@@ -19,3 +19,4 @@ for (const [source, destination] of files) {
 }
 
 await cp('assets', 'public/assets', { recursive: true });
+await cp('sv', 'public/sv', { recursive: true });
