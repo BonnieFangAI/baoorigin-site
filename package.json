@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "prebuild": "node scripts/prepare-static.mjs",
-    "build": "vinext build && node scripts/finalize-hosting.mjs"
+    "build": "vinext build && node scripts/finalize-hosting.mjs",
+    "gsc:status": "node scripts/search-console.mjs status",
+    "gsc:queries": "node scripts/search-console.mjs queries"
   },
   "dependencies": {
     "react": "19.2.8",
@@ -16,6 +18,7 @@
     "@mdx-js/rollup": "^3.1.1",
     "@vitejs/plugin-react": "^5.2.0",
     "@vitejs/plugin-rsc": "^0.5.29",
+    "google-auth-library": "^10.9.1",
     "vite": "^8.1.5"
   }
 }
