@@ -36,6 +36,10 @@ img, svg { display: block; }
 .primary-nav > a:not(.nav-cta) { position: relative; }
 .primary-nav > a:not(.nav-cta)::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -6px; height: 1px; background: currentColor; transition: right .25s; }
 .primary-nav > a:not(.nav-cta):hover::after { right: 0; }
+.language-switch { display: inline-flex; align-items: center; gap: 7px; color: rgba(255,255,255,.62); font-size: 12px; font-weight: 600; letter-spacing: .08em; }
+.language-switch a { color: var(--white); transition: color .2s; }
+.language-switch a:hover { color: var(--jade); }
+.language-switch [aria-current="page"] { color: var(--white); }
 .nav-cta { padding: 11px 18px; border: 1px solid rgba(255,255,255,.45); border-radius: 2px; transition: background .2s, color .2s; }
 .nav-cta:hover { background: var(--cream); color: var(--green); }
 .menu-toggle { display: none; color: inherit; border: 0; background: transparent; padding: 10px; }
@@ -108,6 +112,8 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 4.5vw, 64px); line-height: 1.09; l
 .service-card.featured ul { border-color: rgba(255,255,255,.18); }
 .service-card li { position: relative; margin: 11px 0; padding-left: 17px; font-size: 12px; }
 .service-card li::before { content: ""; position: absolute; left: 0; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: var(--copper); }
+.services-deep-links { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 38px; }
+.services-deep-links p { width: 100%; margin: 0; color: var(--muted); font-size: 13px; }
 
 .approach { background: var(--green); color: var(--white); }
 .approach-grid { display: grid; grid-template-columns: .8fr 1.1fr; gap: 140px; align-items: start; }
@@ -260,6 +266,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 4.5vw, 64px); line-height: 1.09; l
   .menu-open .menu-toggle > span:first-child { transform: translateY(3.5px) rotate(45deg); }
   .menu-open .menu-toggle > span:nth-child(2) { transform: translateY(-3.5px) rotate(-45deg); }
   .primary-nav { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 22px; padding: 80px 36px; background: var(--green); transform: translateX(100%); transition: transform .3s ease; font-family: var(--display); font-size: 28px; }
+  .primary-nav .language-switch { font-family: var(--sans); font-size: 14px; }
   .menu-open .primary-nav { transform: translateX(0); }
   .nav-cta { margin-top: 14px; font-family: var(--sans); font-size: 14px; }
   .hero { min-height: 740px; height: 100svh; }

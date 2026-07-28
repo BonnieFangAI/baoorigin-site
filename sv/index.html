@@ -5,21 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#173a34" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="description" content="BaoOrigin hjälper svenska företag med sourcing i Kina: fabrikssökning, leverantörskontroll, offertjämförelse och produktionsuppföljning." />
+    <meta
+      name="description"
+      content="BaoOrigin hjälper svenska företag att hitta, kontrollera och följa upp pålitliga tillverkare i Kina."
+    />
+    <meta property="og:title" content="BaoOrigin — Sourcing och leverantörskontroll i Kina" />
+    <meta
+      property="og:description"
+      content="Er partner på plats i Kina. Verifierat i Kina. Redo för Europa."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://baoorigin.com/sv/" />
+    <meta property="og:site_name" content="BaoOrigin" />
+    <meta property="og:locale" content="sv_SE" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:image" content="https://baoorigin.com/assets/baoorigin-factory-visit.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BaoOrigin — Sourcing och leverantörskontroll i Kina" />
+    <meta
+      name="twitter:description"
+      content="Er partner på plats i Kina. Verifierat i Kina. Redo för Europa."
+    />
+    <meta name="twitter:image" content="https://baoorigin.com/assets/baoorigin-factory-visit.png" />
     <link rel="canonical" href="https://baoorigin.com/sv/" />
     <link rel="alternate" hreflang="sv" href="https://baoorigin.com/sv/" />
     <link rel="alternate" hreflang="en" href="https://baoorigin.com/" />
     <link rel="alternate" hreflang="x-default" href="https://baoorigin.com/" />
-    <meta property="og:title" content="Sourcing i Kina för svenska företag | BaoOrigin" />
-    <meta property="og:description" content="En tydligare väg från produktidé till kvalificerad leverantör i Kina." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://baoorigin.com/sv/" />
-    <meta property="og:locale" content="sv_SE" />
-    <meta property="og:image" content="https://baoorigin.com/assets/baoorigin-factory-visit.png" />
     <link rel="icon" href="/assets/favicon.png" type="image/png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/styles.css" />
     <script src="/script.js" defer></script>
     <script type="application/ld+json">
@@ -28,167 +47,316 @@
         "@type": "ProfessionalService",
         "name": "BaoOrigin",
         "url": "https://baoorigin.com/sv/",
-        "description": "Sourcing, fabrikssökning och leverantörskontroll i Kina för svenska och europeiska företag.",
-        "founder": {"@type": "Person", "name": "Bao Fang"},
+        "description": "Sourcing och leverantörskontroll i Kina för svenska och europeiska företag.",
+        "founder": {
+          "@type": "Person",
+          "name": "Bao Fang"
+        },
         "areaServed": ["Sweden", "Europe"],
-        "availableLanguage": ["sv", "en", "zh"],
-        "serviceType": ["Sourcing i Kina", "Fabrikssökning", "Leverantörskontroll", "Produktionsuppföljning"]
+        "availableLanguage": ["sv", "en"],
+        "serviceType": [
+          "Leverantörssökning",
+          "Fabrikskontroll",
+          "Kommersiellt inköpsstöd",
+          "Produktionsuppföljning"
+        ],
+        "knowsAbout": [
+          "Sourcing i Kina",
+          "Leverantörskontroll",
+          "Fabrikssökning",
+          "Produktionsuppföljning"
+        ]
       }
     </script>
-    <title>Sourcing i Kina för svenska företag | BaoOrigin</title>
+    <title>BaoOrigin — Sourcing och leverantörskontroll i Kina</title>
   </head>
-  <body class="seo-page">
+  <body>
     <a class="skip-link" href="#main">Hoppa till innehållet</a>
-    <header class="seo-header">
+
+    <header class="site-header" data-header>
       <div class="container nav-wrap">
-        <a class="brand" href="/sv/" aria-label="BaoOrigin startsida på svenska">
+        <a class="brand" href="#top" aria-label="BaoOrigin startsida">
           <img class="brand-logo" src="/assets/baoorigin-logo.png" alt="BaoOrigin" />
         </a>
-        <nav class="seo-nav" aria-label="Huvudmeny">
-          <a href="/sv/fabrik-i-kina/">Fabrik i Kina</a>
-          <a href="/sv/sourcing-i-kina/">Sourcing</a>
-          <a href="/" lang="en">English</a>
-          <a class="nav-cta" href="mailto:hello@baoorigin.com?subject=Förfrågan%20om%20sourcing%20i%20Kina">Kontakta oss</a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span>
+          <span class="sr-only">Öppna menyn</span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Huvudmeny">
+          <a href="#services">Tjänster</a>
+          <a href="#approach">Arbetssätt</a>
+          <a href="#field-notes">Fältanteckningar</a>
+          <a href="#about">Om oss</a>
+          <div class="language-switch" aria-label="Välj språk">
+            <a href="/" lang="en" hreflang="en">EN</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">SV</span>
+          </div>
+          <a class="nav-cta" href="#contact">Starta ett projekt</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="seo-hero">
-        <div class="container seo-hero-grid">
-          <div>
-            <p class="eyebrow light">Sverige · Kina</p>
-            <h1>Sourcing i Kina, med en tydligare väg till rätt leverantör.</h1>
+      <section class="hero" id="top">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow light">Sourcing i Kina &amp; leverantörskontroll</p>
+            <h1>Verifierat i Kina.<br /><em>Redo för Europa.</em></h1>
             <p class="hero-intro">
-              BaoOrigin hjälper svenska och europeiska företag att hitta, granska och följa upp
-              tillverkare i Kina — från första produktbrief till ett bättre underbyggt inköpsbeslut.
+              BaoOrigin hjälper svenska och europeiska företag att hitta, kontrollera och följa upp
+              pålitliga tillverkare i Kina — med tydlig kommunikation från första brief till leverans.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="mailto:hello@baoorigin.com?subject=Förfrågan%20om%20sourcing%20i%20Kina">Beskriv ditt projekt</a>
-              <a class="text-link light-link" href="/sv/fabrik-i-kina/">Så hittar vi rätt fabrik</a>
+              <a class="button button-primary" href="#contact">Diskutera ert projekt</a>
+              <a class="text-link light-link" href="#approach">Se hur det fungerar</a>
             </div>
           </div>
-          <aside class="seo-hero-aside" aria-label="BaoOrigins arbetsområden">
-            <p>Praktiskt stöd</p>
+
+          <aside class="hero-card" data-reveal data-delay="120">
+            <p>Stöd på plats</p>
+            <div class="hero-card-row">
+              <span>Europa</span>
+              <div class="route"><i></i></div>
+              <span>Kina</span>
+            </div>
             <ul>
-              <li>Riktad sökning efter tillverkare</li>
-              <li>Kontroll av bolag och kapacitet</li>
-              <li>Offert-, MOQ- och ledtidsjämförelse</li>
-              <li>Provorder och produktionsuppföljning</li>
+              <li><span>01</span> Leverantörssökning</li>
+              <li><span>02</span> Fabrikskontroll</li>
+              <li><span>03</span> Produktionsuppföljning</li>
             </ul>
           </aside>
         </div>
+        <a class="scroll-cue" href="#intro" aria-label="Gå till introduktionen"><span></span></a>
       </section>
 
-      <div class="breadcrumb">
-        <div class="container"><a href="/">BaoOrigin</a><span>/</span>Svenska</div>
-      </div>
-
-      <section class="seo-main">
-        <div class="container seo-layout">
-          <article class="seo-article">
-            <h2>Mer än en lista med fabriker</h2>
-            <p class="lead">
-              Att hitta ett företagsnamn på en marknadsplats är enkelt. Att avgöra om leverantören
-              kan tillverka rätt produkt, i rätt kvalitet och med fungerande kommunikation är den
-              verkliga uppgiften.
-            </p>
-            <p>
-              Vårt arbete börjar därför med kravbilden: produkt, material, målpris, ordervolym,
-              kvalitetsnivå, dokumentation och tidsplan. Därefter söker och jämför vi relevanta
-              kandidater. Resultatet ska ge er ett beslutsunderlag, inte bara fler inkorgstrådar.
-            </p>
-
-            <div class="seo-fact-grid">
-              <div class="seo-fact">
-                <strong>Fabrikssökning</strong>
-                <p>Identifiera tillverkare med rätt produktionsförmåga och kommersiella villkor.</p>
-              </div>
-              <div class="seo-fact">
-                <strong>Leverantörskontroll</strong>
-                <p>Granska bolagsuppgifter, fabrikens roll, kapacitet och relevanta dokument.</p>
-              </div>
-              <div class="seo-fact">
-                <strong>Kommersiellt stöd</strong>
-                <p>Skapa jämförbara offerter och tydliggör MOQ, ledtid, betalning och ansvar.</p>
-              </div>
-              <div class="seo-fact">
-                <strong>Uppföljning</strong>
-                <p>Följ prov, produktion och avvikelser med en tydlig kontakt mellan Sverige och Kina.</p>
-              </div>
-            </div>
-
-            <h2>En process byggd för bättre beslut</h2>
-            <ol class="seo-steps">
-              <li><span>01</span><div><strong>Produktbrief</strong><p>Vi samlar krav, volym, målmarknad och de risker som måste hanteras.</p></div></li>
-              <li><span>02</span><div><strong>Sökning och första urval</strong><p>Vi kartlägger relevanta tillverkare och sorterar bort kandidater som inte passar uppdraget.</p></div></li>
-              <li><span>03</span><div><strong>Kontroll och jämförelse</strong><p>Företagsuppgifter, kapacitet, kommunikation och offertvillkor sammanställs strukturerat.</p></div></li>
-              <li><span>04</span><div><strong>Prov och nästa steg</strong><p>Vi hjälper er planera prov, uppföljning eller en fördjupad kontroll innan order.</p></div></li>
-            </ol>
-
-            <div class="seo-callout">
-              <strong>Importörens ansvar ligger kvar i Sverige och EU.</strong>
-              <p>
-                Leverantörskontroll ersätter inte produkttestning, juridisk rådgivning eller
-                bedömning av EU-krav. Vi hjälper till att samla och strukturera underlag, och
-                markerar när en ackrediterad testpartner eller annan specialist bör kopplas in.
-              </p>
-            </div>
-
-            <h2>För företag som vill arbeta långsiktigt</h2>
-            <p>
-              BaoOrigin passar bäst när ni har en konkret produkt eller kategori, en realistisk
-              inköpsvolym och vill bygga en stabil leverantörsrelation. Vi kan stödja ett avgränsat
-              steg eller följa processen från sökning till produktion. Om uppdraget inte är redo
-              för fabrikssökning säger vi det tidigt.
-            </p>
-            <p>
-              Läs vår fördjupning om att <a href="/sv/fabrik-i-kina/">hitta rätt fabrik i Kina</a>
-              eller se hur vi arbetar med <a href="/sv/sourcing-i-kina/">sourcing och
-              leverantörssökning i Kina</a>.
-            </p>
-          </article>
-
-          <aside class="seo-sidebar">
-            <div class="seo-sidebar-card">
-              <h2>Utforska</h2>
-              <ul>
-                <li><a href="/sv/fabrik-i-kina/">Hitta fabrik i Kina</a></li>
-                <li><a href="/sv/sourcing-i-kina/">Sourcing i Kina</a></li>
-                <li><a href="/#services">Tjänster på engelska</a></li>
-                <li><a href="/#about">Om BaoOrigin</a></li>
-              </ul>
-            </div>
-            <div class="seo-sidebar-card">
-              <h2>Har ni en produktbrief?</h2>
-              <p>Skicka produkt, ungefärlig volym, målmarknad och var ni befinner er i processen.</p>
-              <a class="button" href="mailto:hello@baoorigin.com?subject=Förfrågan%20om%20sourcing%20i%20Kina">hello@baoorigin.com</a>
-            </div>
-          </aside>
+      <section class="signal-bar" aria-label="Kärnkompetenser">
+        <div class="container signal-grid">
+          <p><span>01</span> Leverantörssökning</p>
+          <p><span>02</span> Kontroll på plats</p>
+          <p><span>03</span> Kommersiellt stöd</p>
+          <p><span>04</span> Produktionsuppföljning</p>
         </div>
       </section>
 
-      <section class="seo-related">
+      <section class="intro section" id="intro">
+        <div class="container intro-grid">
+          <div data-reveal>
+            <p class="eyebrow">En bättre väg till rätt leverantör</p>
+            <h2>Att hitta en fabrik är enkelt.<br />Att veta vem som kan leverera är svårare.</h2>
+          </div>
+          <div class="intro-copy" data-reveal data-delay="100">
+            <p class="lead">
+              En bra leverantör är mer än en konkurrenskraftig offert. Ni behöver rätt kompetens,
+              verklig kapacitet, jämn kvalitet och kommunikation som fungerar över avstånd.
+            </p>
+            <p>
+              Vi kombinerar lokal närvaro i Kina med ett europeiskt affärsperspektiv. Det ger färre
+              antaganden, tydligare beslut och en sourcingprocess som utgår från era faktiska behov.
+            </p>
+            <a class="text-link" href="#services">Utforska våra tjänster</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
         <div class="container">
-          <div class="seo-related-heading">
-            <div><p class="eyebrow">Fördjupning</p><h2>Börja med rätt fråga</h2></div>
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="eyebrow">Vad vi gör</p>
+              <h2>Från brief till produktion<br />gör vi inköpsprocessen tydligare.</h2>
+            </div>
+            <p>
+              Välj ett avgränsat uppdrag eller låt BaoOrigin stödja hela sourcingresan. Varje projekt
+              anpassas efter produkten, risknivån och företagets utvecklingsfas.
+            </p>
           </div>
-          <div class="seo-card-grid">
-            <a class="seo-card" href="/sv/fabrik-i-kina/"><small>Guide</small><h3>Hur hittar man rätt fabrik i Kina?</h3><p>En praktisk väg från produktkrav till kvalificerad tillverkare.</p><span class="text-link">Läs guiden</span></a>
-            <a class="seo-card" href="/sv/sourcing-i-kina/"><small>Tjänst</small><h3>Sourcing och leverantörssökning</h3><p>Vad en sourcingprocess bör innehålla innan ni går vidare med order.</p><span class="text-link">Se processen</span></a>
-            <a class="seo-card" href="mailto:hello@baoorigin.com?subject=Produktbrief%20för%20Kina"><small>Projekt</small><h3>Diskutera en konkret produkt</h3><p>Berätta vad ni vill tillverka, volymen och er målmarknad.</p><span class="text-link">Kontakta BaoOrigin</span></a>
+
+          <div class="service-grid">
+            <article class="service-card" data-reveal>
+              <div class="service-number">01</div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="11"/><path d="m29.5 29.5 9 9M21 15v12M15 21h12"/></svg>
+              </div>
+              <h3>Leverantörssökning</h3>
+              <p>Riktad research, leverantörskontakt och ett kvalificerat urval utifrån er brief.</p>
+              <ul>
+                <li>Matchning av produkt och kapacitet</li>
+                <li>Kontroll av MOQ, pris och ledtid</li>
+                <li>Strukturerad leverantörsjämförelse</li>
+              </ul>
+            </article>
+
+            <article class="service-card featured" data-reveal data-delay="70">
+              <div class="service-number">02</div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 5 39 11v11c0 10-6.4 17.3-15 21-8.6-3.7-15-11-15-21V11l15-6Z"/><path d="m17 24 5 5 10-11"/></svg>
+              </div>
+              <h3>Fabrikskontroll</h3>
+              <p>Kontroller på distans och platsbesök som gör leverantörens påståenden möjliga att bedöma.</p>
+              <ul>
+                <li>Bolagsidentitet och exporterfarenhet</li>
+                <li>Kapacitet, kvalitetsarbete och underleverantörer</li>
+                <li>Verifieringsrapport med bildbevis</li>
+              </ul>
+            </article>
+
+            <article class="service-card" data-reveal data-delay="140">
+              <div class="service-number">03</div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M7 12h34v24H7z"/><path d="M7 19h34M16 7v10M32 7v10M15 28h7M26 28h7"/></svg>
+              </div>
+              <h3>Kommersiellt stöd</h3>
+              <p>Praktisk samordning kring prover, offerter och förhandlingar innan ni fattar beslut.</p>
+              <ul>
+                <li>Uppföljning av prover och specifikationer</li>
+                <li>Förtydligande av offert och villkor</li>
+                <li>Stöd i interkulturella förhandlingar</li>
+              </ul>
+            </article>
+
+            <article class="service-card" data-reveal data-delay="210">
+              <div class="service-number">04</div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M7 39h34M10 39V21l14-8v26M24 25l14-8v22M15 27h4M15 33h4M29 27h4M29 33h4"/></svg>
+              </div>
+              <h3>Produktionsuppföljning</h3>
+              <p>Lokal kommunikation och uppföljning som synliggör problem innan de orsakar förseningar.</p>
+              <ul>
+                <li>Uppföljning av produktionsmilstolpar</li>
+                <li>Eskalering och samordning av avvikelser</li>
+                <li>Samordning med inspektionspartner</li>
+              </ul>
+            </article>
           </div>
+
+          <div class="services-deep-links" data-reveal>
+            <p>Fördjupa er i vår svenska vägledning:</p>
+            <a class="text-link" href="/sv/fabrik-i-kina/">Hitta rätt fabrik i Kina</a>
+            <a class="text-link" href="/sv/sourcing-i-kina/">Sourcing i Kina</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="approach section" id="approach">
+        <div class="container approach-grid">
+          <div class="approach-sticky" data-reveal>
+            <p class="eyebrow light">Vårt arbetssätt</p>
+            <h2>En tydlig process.<br /><em>Ingen svart låda.</em></h2>
+            <p>
+              Ni är nära besluten medan vi hanterar avståndet, språket och kontakten med leverantörerna.
+            </p>
+            <a class="button button-outline" href="#contact">Skicka er brief</a>
+          </div>
+
+          <ol class="process-list">
+            <li data-reveal>
+              <span class="process-index">01</span>
+              <div><h3>Definiera briefen</h3><p>Vi klargör produkt, volymer, marknad, målpris, tidsplan och krav som inte är förhandlingsbara.</p></div>
+            </li>
+            <li data-reveal>
+              <span class="process-index">02</span>
+              <div><h3>Sök och sålla</h3><p>Vi identifierar relevanta tillverkare, kontaktar dem direkt och jämför lämplighet före vårt urval.</p></div>
+            </li>
+            <li data-reveal>
+              <span class="process-index">03</span>
+              <div><h3>Kontrollera och validera</h3><p>Vi granskar företaget bakom offerten, bedömer kapaciteten och samordnar prover eller platsbesök.</p></div>
+            </li>
+            <li data-reveal>
+              <span class="process-index">04</span>
+              <div><h3>Besluta och leverera</h3><p>Ni fattar det kommersiella beslutet med bättre underlag. Vi fortsätter där uppföljning skapar värde.</p></div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="field-notes section" id="field-notes">
+        <div class="container field-grid">
+          <div class="field-visual" data-reveal>
+            <img
+              class="china-cluster-map"
+              src="/assets/china-manufacturing-map.svg"
+              alt="Karta över Kina med viktiga tillverkningsregioner kring Qingdao, Shanghai och Suzhou, Hangzhou och Ningbo, Quanzhou och Xiamen, Guangzhou och Foshan samt Shenzhen och Dongguan."
+            />
+            <div class="field-stamp"><strong>CHN</strong><span>Fältresearch<br />Hösten 2026</span></div>
+          </div>
+          <div class="field-copy" data-reveal data-delay="100">
+            <p class="eyebrow">BaoOrigin Fältanteckningar</p>
+            <h2>Insikter från fabriker,<br />utan säljpitchen.</h2>
+            <p class="lead">
+              Från hösten 2026 publicerar vi praktiska fältanteckningar från Kinas tillverkningsregioner.
+            </p>
+            <p>
+              Varje rapport fokuserar på det europeiska inköpare behöver veta: kapacitet, typiska MOQ,
+              ledtider, kvalitetssystem, exporterfarenhet och frågor att ställa före en beställning.
+            </p>
+            <div class="coming-label"><span></span> Den första fältserien förbereds</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div data-reveal>
+            <p class="eyebrow">Varför BaoOrigin</p>
+            <h2>Byggt mellan två affärskulturer.</h2>
+          </div>
+          <div class="about-copy" data-reveal data-delay="100">
+            <p class="lead">
+              BaoOrigin grundades av Bao Fang, en kinesisk entreprenör bosatt i Sverige, för att göra
+              sourcing i Kina mer transparent och genomförbar för europeiska företag.
+            </p>
+            <p>
+              Vi förstår tempot och den relationsdrivna affärsverkligheten i Kina — och den
+              dokumentation, förutsägbarhet och direkta kommunikation som europeiska inköpare förväntar sig.
+            </p>
+            <div class="principles">
+              <div><strong>Oberoende rådgivning</strong><span>Våra rekommendationer börjar med köparens brief.</span></div>
+              <div><strong>Bevis före påståenden</strong><span>Vi skiljer på det som uppges och det som verifieras.</span></div>
+              <div><strong>Tydliga kommersiella roller</strong><span>Pris, omfattning och ansvar avtalas i förväg.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-panel" data-reveal>
+          <div>
+            <p class="eyebrow light">Börja med er sourcingbrief</p>
+            <h2>Vad vill ni tillverka?</h2>
+            <p>
+              Berätta om produkten, förväntad volym, målmarknad och var ni befinner er i processen.
+              Vi återkommer med rätt nästa steg — även om bedömningen är att projektet inte är redo än.
+            </p>
+          </div>
+          <a class="button button-cream" href="mailto:hello@baoorigin.com?subject=Förfrågan%20om%20sourcing%20i%20Kina">
+            Kontakta BaoOrigin
+          </a>
+          <p class="contact-note">
+            <a href="mailto:hello@baoorigin.com">hello@baoorigin.com</a>
+          </p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-top">
-        <a class="brand footer-brand" href="/sv/"><img class="brand-logo" src="/assets/baoorigin-logo.png" alt="BaoOrigin" /></a>
-        <p>Sourcing och leverantörskontroll<br />Sverige · Kina</p>
-        <div class="footer-links"><a href="/sv/fabrik-i-kina/">Fabrik i Kina</a><a href="/sv/sourcing-i-kina/">Sourcing</a><a href="/">English</a><a href="/privacy.html">Privacy</a></div>
+        <a class="brand footer-brand" href="#top">
+          <img class="brand-logo" src="/assets/baoorigin-logo.png" alt="BaoOrigin" />
+        </a>
+        <p>Sourcing och leverantörskontroll i Kina<br />Sverige · Kina</p>
+        <div class="footer-links">
+          <a href="#services">Tjänster</a><a href="#approach">Arbetssätt</a><a href="#field-notes">Fältanteckningar</a><a href="#contact">Kontakt</a><a href="/sv/fabrik-i-kina/">Fabrik i Kina</a><a href="/sv/sourcing-i-kina/">Sourcing i Kina</a><a href="/">English</a><a href="/privacy.html">Privacy</a>
+        </div>
       </div>
-      <div class="container footer-bottom"><p>© 2026 BaoOrigin. Alla rättigheter förbehållna.</p><p>Verified in China. Ready for Europe.</p></div>
+      <div class="container footer-bottom">
+        <p>© <span data-year></span> BaoOrigin. Alla rättigheter förbehållna.</p>
+        <p>Verified in China. Ready for Europe.</p>
+      </div>
     </footer>
   </body>
 </html>
