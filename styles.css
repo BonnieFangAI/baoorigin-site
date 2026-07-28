@@ -238,6 +238,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 4.5vw, 64px); line-height: 1.09; l
 .seo-related { padding: 88px 0; background: #e9ede8; }
 .seo-related-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 34px; }
 .seo-related-heading h2 { font-size: 40px; }
+.resources-intro { max-width: 430px; margin: 0 0 4px; color: var(--muted); }
 .seo-card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .seo-card { display: flex; flex-direction: column; min-height: 260px; padding: 28px; border: 1px solid var(--line); background: var(--paper); transition: transform .2s, background .2s; }
 .seo-card:hover { transform: translateY(-4px); background: var(--white); }
@@ -321,6 +322,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px, 4.5vw, 64px); line-height: 1.09; l
   .footer-links { grid-column: auto; }
   .footer-bottom { flex-direction: column; gap: 8px; }
   .seo-nav a:not(.nav-cta) { display: none; }
+  .seo-nav .language-switch a { display: inline; }
   .seo-hero { padding: 82px 0 72px; }
   .seo-main { padding: 72px 0 88px; }
   .seo-article h2 { margin-top: 62px; }
