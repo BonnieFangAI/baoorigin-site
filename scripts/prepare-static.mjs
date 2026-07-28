@@ -23,3 +23,4 @@ await cp('sv', 'public/sv', { recursive: true });
 await cp('china-sourcing', 'public/china-sourcing', { recursive: true });
 await cp('find-a-manufacturer-in-china', 'public/find-a-manufacturer-in-china', { recursive: true });
 await cp('supplier-verification-china', 'public/supplier-verification-china', { recursive: true });
+await cp('insights', 'public/insights', { recursive: true });
