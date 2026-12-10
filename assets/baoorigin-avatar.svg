@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">BaoOrigin avatar</title>
+  <desc id="desc">BaoOrigin square avatar with the earth, jade disc and origin symbol.</desc>
+  <rect width="1024" height="1024" rx="176" fill="#173a34"/>
+  <g fill="none" stroke="#f2efe6" stroke-width="46" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="196" y="196" width="632" height="632" rx="12"/>
+    <circle cx="512" cy="512" r="200"/>
+  </g>
+  <circle cx="512" cy="512" r="60" fill="#bd7654"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">BaoOrigin logo</title>
+  <desc id="desc">BaoOrigin symbol and wordmark in deep jade green and warm copper.</desc>
+  <g transform="translate(20 20)">
+    <rect x="28" y="28" width="184" height="184" rx="5" fill="none" stroke="#173a34" stroke-width="11"/>
+    <circle cx="120" cy="120" r="58" fill="none" stroke="#173a34" stroke-width="11"/>
+    <circle cx="120" cy="120" r="17" fill="#bd7654"/>
+  </g>
+  <text x="310" y="180" fill="#173a34" font-family="Manrope, 'Noto Sans', Arial, sans-serif" font-size="112" font-weight="600" letter-spacing="-5">BaoOrigin</text>
+</svg>
